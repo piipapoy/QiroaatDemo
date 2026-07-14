@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Qiroaat" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#FFF7E6</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/transparent_splash_icon</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#FFF7E6</item>
+        <item name="android:statusBarColor">#FFF7E6</item>
+        <item name="android:navigationBarColor">#FFF7E6</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

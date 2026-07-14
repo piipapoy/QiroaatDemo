@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#FFF7E6</color>
+    <color name="background">#FCF9F8</color>
+    <color name="ink">#111111</color>
+    <color name="primaryYellow">#FFE45E</color>
+    <color name="primaryYellowAlt">#FDE25D</color>
+    <color name="primaryDark">#6D5E00</color>
+    <color name="secondaryBlue">#7ED4FD</color>
+    <color name="secondaryDark">#006686</color>
+    <color name="successGreen">#86EFAC</color>
+    <color name="errorSoft">#FFDAD6</color>
+    <color name="errorRed">#BA1A1A</color>
+    <color name="tertiaryPink">#FFDCDF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surfaceAlt">#F6F3F2</color>
+    <color name="outline">#7D7763</color>
+    <color name="icon_background">#FFF7E6</color>
+</resources>
